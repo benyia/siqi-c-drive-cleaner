@@ -1,0 +1,5 @@
+# 保证 Windows 批处理脚本始终保持原生 GBK (CP936) + CRLF 字节，
+# 确保通过 git clone、Download ZIP 或 Raw 下载后在中文 Windows 下直接双击即可正常运行不乱码
+*.bat binary
+README.md text eol=lf
+LICENSE text eol=lf
